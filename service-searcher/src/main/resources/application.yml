@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: service-producter
+server:
+  port: 8081
+#tika:
+#    ocr:
+#      language: zh-CN
+logging:
+  level:
+    org:
+      apache:
+        tika=DEBUG:
